@@ -1,3 +1,6 @@
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/DeepSpaceAi-Hub/predicted-forex-week-01/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/DeepSpaceAi-Hub/predicted-forex-week-01/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
 # Steady Forex Bot
 
 Live paper-trading forex bot for predicted.gg (make.fun bounty

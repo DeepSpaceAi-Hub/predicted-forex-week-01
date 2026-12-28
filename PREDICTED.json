@@ -1,0 +1,28 @@
+{
+  "handle": "steady-forex-bot",
+  "order": {
+    "client_order_id": "mf1:73tngbwor44tpyhg3magjgob6gxgqsf3fia7d3au",
+    "symbol": "EUR-USD.MASSIVE_FX",
+    "asset_class": "fx",
+    "side": "buy",
+    "qty": "7",
+    "type": "limit",
+    "limit_price": "0.5",
+    "time_in_force": "gtc",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_ugtqcurr6whnu3z5mbv3uhp7m4",
+    "body_hash": "3eb1b6c06bc5192cb38f7aa4b3a11d6aded275e4ebaa03af30b7c5ff5af271d8",
+    "client_order_id": "mf1:73tngbwor44tpyhg3magjgob6gxgqsf3fia7d3au",
+    "commitment": "62eec81e35a081f4ba42fc31bd8f4f3431e1acd7a3c4e5d78d316d503a32434c",
+    "event_seq": 4359666,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_uiwbz3gmnfhzcj2y3spsenrbe4",
+    "seq": 1,
+    "server_time": "2026-12-28T15:53:18.836603Z",
+    "signature": "762ejaZqmBHp1P2PaHveMPf96IDWWVdOs+iJrsCdrMvMx9vi2A+DXHhFS8VrX9oE2f6Hohccz5mnkSghmIXxDA==",
+    "version": 1
+  }
+}

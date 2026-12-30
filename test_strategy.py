@@ -1,5 +1,5 @@
 import unittest
-from strategy import signal, exit_reason, qty_for, ema, rsi
+from strategy import signal, exit_reason, qty_for, ema, rsi, scale_factor
 
 class T(unittest.TestCase):
     def test_uptrend_buy(self):
@@ -19,9 +19,16 @@ class T(unittest.TestCase):
         self.assertEqual(exit_reason(1.1, 1.115, "sell", 1), "stop_loss")
         self.assertIsNone(exit_reason(1.1, 1.101, "buy", 1))
         self.assertEqual(exit_reason(1.1, 1.101, "buy", 100), "max_hold")
-    def test_qty(self):
-        self.assertEqual(qty_for("EUR-USD.MASSIVE_FX", 1.0), "8000")
-        self.assertEqual(qty_for("USD-JPY.MASSIVE_FX", 155.0), "8000")
+    def test_qty_slice(self):
+        self.assertEqual(qty_for("EUR-USD.MASSIVE_FX", 1.0), "16000")
+        self.assertEqual(qty_for("USD-JPY.MASSIVE_FX", 155.0), "16000")
+        # EUR-GBP cross: qty from EURUSD price, not the GBP price
+        self.assertEqual(qty_for("EUR-GBP.MASSIVE_FX", 0.836, 16000, 1.06), "15094")
+    def test_scale_factor(self):
+        self.assertEqual(scale_factor(100000, 0), 1.0)
+        self.assertEqual(scale_factor(97000, 0), 0.5)
+        self.assertEqual(scale_factor(100000, 3), 0.5)
+        self.assertEqual(scale_factor(94000, 0), 0.0)
     def test_rsi_bounds(self):
         self.assertTrue(0 <= rsi([1 + i * 0.01 for i in range(30)]) <= 100)
     def test_ema(self):
